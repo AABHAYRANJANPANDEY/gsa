@@ -33,7 +33,7 @@ Kothri
 
 ### Ambassador Name
 ~~~text
-Ashish Ranjan Pandey
+Aabhay Ranjan Pandey
 ~~~
 
 ### Ambassador's Gmail Address
