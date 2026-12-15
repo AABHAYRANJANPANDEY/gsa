@@ -60,7 +60,7 @@ My 2027 is all about building early, shipping steadily, and staying sharp—help
 
 ### Share the link to your Gemini chat where you planned your 2027
 ```text
-https://share.gemini.google/Ojoq3yrzYE61
+https://share.gemini.google/6IEIwYIKBlaW
 ```
 
 ### Google Document Link
