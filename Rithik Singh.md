@@ -60,7 +60,7 @@ My 2027 is all about helping you turn ideas into reality—from sharp prompts an
 
 ### Share the link to your Gemini chat where you planned your 2027
 ```text
-https://share.gemini.google/Ojoq3yrzYE61
+https://share.gemini.google/2NQFogbKvdVg
 ```
 
 ### Google Document Link
