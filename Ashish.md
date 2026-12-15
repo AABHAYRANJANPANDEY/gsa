@@ -60,7 +60,7 @@ My 2027 is all about turning preparation into shipped impact. By the end of the 
 
 ### Share the link to your Gemini chat where you planned your 2027
 ```text
-https://share.gemini.google/4ILsXL0csHKY
+https://share.gemini.google/Ojoq3yrzYE61
 ```
 
 ### Google Document Link
